@@ -1,0 +1,53 @@
+:root { --navy:#123047; --ink:#18364a; --blue:#1769e0; --blue-dark:#0f4fae; --blue-light:#eaf2ff; --teal:var(--blue); --mint:var(--blue-light); --sky:#edf5ff; --coral:var(--blue); --line:#d6e4f5; --white:#fff; --orange:var(--blue); --orange-dark:var(--blue-dark); --orange-light:var(--blue-light); --tangerine:var(--blue); --tangerine-dark:var(--blue-dark); --tangerine-light:var(--blue-light); --yellow:#6aa8ff; --yellow-light:#eff6ff; --gold:var(--blue); --db-gold:var(--blue); --db-gold-bg:var(--blue-light); --db-orange:var(--blue); --db-orange-bg:var(--blue-light); --grad:linear-gradient(135deg,#1769e0,#3a86ff); }
+* { scrollbar-color: var(--teal) #eef7f8; }
+body { background: linear-gradient(135deg,#f7fcfc 0%,#edf7fb 55%,#f9fdfd 100%) !important; color:var(--ink) !important; }
+body::before { content:""; position:fixed; width:42vw; height:42vw; right:-14vw; top:12vh; z-index:-1; background:radial-gradient(circle,rgba(55,184,174,.16),transparent 68%); pointer-events:none; }
+#navbar, .db-header { background:rgba(255,255,255,.86) !important; backdrop-filter:blur(16px); border-bottom:1px solid var(--line) !important; box-shadow:0 8px 28px rgba(18,48,71,.06) !important; }
+.loader-edu-icon stop { stop-color:#1769e0 !important; }
+.care-brand { display:inline-flex; align-items:center; gap:9px; height:39px; color:#123047; font:800 1.35rem/1 Poppins,sans-serif; letter-spacing:-.07em; white-space:nowrap; }
+.stackly-word { display:inline-block; }
+.nav-menu a, .sidebar-menu a { color:var(--ink) !important; font-weight:600 !important; }
+.nav-menu a.active, .nav-menu a:hover, .sidebar-menu li.active a { color:var(--teal) !important; }
+.btn-register,.btn-primary,.btn-primary-db,.btn-timeline { background:linear-gradient(135deg,#1769e0,#3a86ff) !important; border:none !important; color:white !important; box-shadow:0 10px 20px rgba(23,105,224,.22) !important; }
+.btn-login { border-color:#1769e0 !important; color:#1769e0 !important; }
+#hero { min-height:720px !important; background:transparent !important; }
+#hero .hero-video-container { background:linear-gradient(100deg,rgba(10,48,70,.9),rgba(10,48,70,.5)),var(--page-hero,url('downloaded_images/healthcare/hero-home.webp')) center/cover !important; border-radius:0 0 56px 56px; overflow:hidden; }
+#hero video { display:none !important; }
+.hero-content h1, .hero-content h2, h1,h2,h3 { color:var(--navy) !important; }
+.hero-content h1 { color:#fff !important; letter-spacing:-.06em; }
+.hero-content p { color:#e2f4f4 !important; }
+.service-card,.feature-card,.course-card,.bc-card,.property-item,.property-detail-card,.stat-card,.dashboard-card,.contact-card { background:rgba(255,255,255,.94) !important; border:1px solid var(--line) !important; box-shadow:0 14px 34px rgba(18,48,71,.08) !important; border-radius:18px !important; }
+section { position:relative; }
+.sec-tag,.eyebrow,.property-category,.property-detail-cat { color:var(--teal) !important; background:var(--mint) !important; border-radius:999px; }
+footer,.footer { background:var(--navy) !important; color:#d9edf0 !important; }
+#dashboard-sidebar { background:linear-gradient(180deg,#123047,#17495d) !important; border-right:none !important; }
+.dashboard-header-brand { margin-right:18px; text-decoration:none; flex:0 0 auto; }
+.sidebar-brand-logo { display:block; height:42px; width:auto; max-width:180px; object-fit:contain; }
+#dashboard-sidebar .sidebar-menu a, #dashboard-sidebar .menu-section-label { color:#d9edf0 !important; }
+#dashboard-sidebar .sidebar-menu li.active { background:rgba(84,210,193,.18) !important; border-radius:12px; }
+.dashboard-body { background:#f3fafb !important; }
+.db-header h1 { font-weight:800 !important; }
+.health-hero-photo { border-radius:22px !important; box-shadow:0 22px 50px rgba(18,48,71,.15) !important; }
+
+/* White, high-contrast copy for every image-backed hero. */
+:is(#hero, [id$="-hero"]) :is(h1, h2, h3, .sec-eyebrow, .hero-sub, .about-hero-sub, .feat-hero-sub) { color:#fff !important; }
+:is(#hero, [id$="-hero"]) p { color:rgba(255,255,255,.92) !important; }
+:is(#hero, [id$="-hero"]) .sec-eyebrow { border-color:rgba(255,255,255,.55) !important; }
+
+/* Dashboard cards sit on a light healthcare surface, so all copy remains readable. */
+.dashboard-body { color:var(--ink) !important; }
+.dashboard-body .header-left h1,
+.dashboard-body .section-title,
+.dashboard-body :is(.stat-card, .section-card, .calendar-card, .schedule-left, .schedule-right, .progress-left, .progress-right, .dashboard-card) :is(h2, h3, h4, p, span, td, th) { color:var(--ink) !important; }
+.dashboard-body :is(.header-left p, .stat-label, .stat-badge, .property-meta, .no-events-text, .event-time, .event-text, .calendar-events-panel) { color:#456176 !important; }
+.dashboard-body .user-chip { color:#fff !important; }
+.dashboard-body .role-badge { color:var(--blue-dark) !important; }
+
+/* The sign-in panel uses a dark surface, so its heading and form copy must stay light. */
+.login-header h2 { color:#fff !important; }
+.login-header p, .login-form-side .role-label, .login-form-side .form-float label { color:rgba(255,255,255,.82) !important; }
+
+/* Explicit coverage for text rendered by the dashboard's dynamic tabs. */
+.dashboard-body :is(.property-item, .property-details, .property-detail-body, .property-detail-footer, .perf-card, .grade-row, .cert-item, .alert-customer-item, .alert-customer-details, .db-table, .calendar-card) :is(h2, h3, h4, p, span, td, th, div) { color:var(--ink) !important; }
+.dashboard-body :is(.property-meta, .property-instructor, .property-detail-footer span, .grade-row span, .cert-details span, .alert-customer-details span, .weekday-label, .day-cell.other-month) { color:#456176 !important; }
+@media (max-width:760px) { #hero .hero-video-container { border-radius:0 0 32px 32px; } .care-brand { font-size:1.1rem; } }
